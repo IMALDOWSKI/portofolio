@@ -15,6 +15,8 @@ const translations = {
     navCv: "CV",
     navContact: "Kontak",
     openMenu: "Buka menu navigasi",
+    themeToDark: "Beralih ke mode gelap",
+    themeToLight: "Beralih ke mode terang",
     heroEyebrow: "LULUSAN IT · TERBUKA UNTUK PELUANG",
     heroTitle: 'Mengubah pertanyaan menjadi <span class="accent-text">solusi yang jelas.</span>',
     heroIntro: "Sebagai lulusan D2 Informatika Komputer yang pernah bekerja di operasional optik dan produksi, saya tertarik memahami alur kerja, mengolah informasi, dan merancang solusi digital. Fokus saya adalah analisis data dan sistem.",
@@ -192,6 +194,8 @@ const translations = {
     navCv: "CV",
     navContact: "Contact",
     openMenu: "Open navigation menu",
+    themeToDark: "Switch to dark mode",
+    themeToLight: "Switch to light mode",
     heroEyebrow: "IT GRADUATE · OPEN TO OPPORTUNITIES",
     heroTitle: 'Turning questions into <span class="accent-text">clear solutions.</span>',
     heroIntro: "As a D2 Informatika Komputer graduate with experience in optical retail operations and production, I am interested in understanding workflows, working with information, and designing digital solutions. My current focus is data and systems analysis.",
@@ -356,9 +360,22 @@ const translations = {
 };
 
 const languageKey = "portfolio-language";
+const themeKey = "portfolio-theme";
 const languageToggle = document.querySelector(".language-toggle");
+const themeToggle = document.querySelector(".theme-toggle");
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNav = document.querySelector(".site-nav");
+const systemThemePreference = window.matchMedia("(prefers-color-scheme: dark)");
+const savedTheme = localStorage.getItem(themeKey);
+let hasThemePreference = savedTheme === "dark" || savedTheme === "light";
+let currentTheme = hasThemePreference ? savedTheme : systemThemePreference.matches ? "dark" : "light";
+
+function applyTheme(theme) {
+  currentTheme = theme;
+  document.documentElement.dataset.theme = theme;
+  const icon = themeToggle?.querySelector("span");
+  if (icon) icon.textContent = theme === "dark" ? "☀" : "☾";
+}
 
 function applyLanguage(language) {
   const dictionary = translations[language] ?? translations.id;
@@ -388,15 +405,34 @@ function applyLanguage(language) {
       language === "id" ? "Switch language to English" : "Ganti bahasa ke Bahasa Indonesia"
     );
   }
+  if (themeToggle) {
+    const label = currentTheme === "dark" ? dictionary.themeToLight : dictionary.themeToDark;
+    themeToggle.setAttribute("aria-label", label);
+  }
 }
 
 const savedLanguage = localStorage.getItem(languageKey);
 let currentLanguage = savedLanguage === "en" ? "en" : "id";
+applyTheme(currentTheme);
 applyLanguage(currentLanguage);
 
 languageToggle?.addEventListener("click", () => {
   currentLanguage = currentLanguage === "id" ? "en" : "id";
   localStorage.setItem(languageKey, currentLanguage);
+  applyLanguage(currentLanguage);
+});
+
+themeToggle?.addEventListener("click", () => {
+  currentTheme = currentTheme === "dark" ? "light" : "dark";
+  hasThemePreference = true;
+  localStorage.setItem(themeKey, currentTheme);
+  applyTheme(currentTheme);
+  applyLanguage(currentLanguage);
+});
+
+systemThemePreference.addEventListener("change", (event) => {
+  if (hasThemePreference) return;
+  applyTheme(event.matches ? "dark" : "light");
   applyLanguage(currentLanguage);
 });
 
