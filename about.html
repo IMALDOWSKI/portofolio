@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cerita, minat, dan latar belajar dalam portofolio pribadi.">
+    <title data-i18n="titleAbout">Tentang Saya | Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" data-i18n-aria-label="homeLink"><span class="brand-mark">H.</span><span class="brand-name" data-i18n="brand">HIKMAL ABRAR</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria-label="openMenu"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" data-i18n-aria-label="mainNavigation">
+        <a class="nav-link" href="index.html" data-i18n="navHome">Beranda</a>
+        <a class="nav-link is-active" href="about.html" aria-current="page" data-i18n="navAbout">Tentang Saya</a>
+        <a class="nav-link" href="projects.html" data-i18n="navProjects">Proyek</a>
+        <a class="nav-link" href="cv.html" data-i18n="navCv">CV</a>
+        <a class="nav-link" href="contact.html" data-i18n="navContact">Kontak</a>
+        <button class="language-toggle" type="button" aria-label="Switch language to English">EN</button>
+      </nav>
+    </header>
+
+    <main class="page-shell interior-page">
+      <section class="page-heading">
+        <p class="eyebrow"><span class="section-number">01</span><span data-i18n="aboutEyebrow">TENTANG SAYA</span></p>
+        <h1 data-i18n="aboutTitle">Senang memahami masalah<br><span class="accent-text">sebelum membangun solusi.</span></h1>
+        <p class="page-lead" data-i18n="aboutLead">Saya lulusan D2 Informatika Komputer dengan latar Application Software Engineering dari LP3I College Banda Aceh. Pengalaman kerja saya mencakup administrasi dan perakitan kacamata, serta staf produksi. Minat saya saat ini adalah analisis data dan sistem.</p>
+      </section>
+
+      <section class="about-grid">
+        <div class="about-narrative">
+          <p class="eyebrow" data-i18n="myPerspective">SUDUT PANDANG SAYA</p>
+          <h2 data-i18n="aboutSubheading">Teknologi bukan hanya soal kode.</h2>
+          <p data-i18n="aboutParagraphOne">Selama kuliah, saya mempelajari pengembangan aplikasi dari sisi front-end hingga back-end. Pengalaman belajar itu memberi saya fondasi untuk memahami bagaimana sebuah produk digital bekerja.</p>
+          <p data-i18n="aboutParagraphTwo">Yang paling membuat saya penasaran adalah hal-hal di balik produk tersebut: kebutuhan apa yang perlu dijawab, informasi apa yang bisa membantu, dan bagaimana sebuah sistem dapat dirancang dengan lebih tepat. Karena itu, saya tertarik mengembangkan diri ke arah Data Analyst dan System Analyst.</p>
+          <p data-i18n="aboutParagraphThree">Pengalaman di Optik Nisa dan SimpangLima Grocery membuat saya berhadapan langsung dengan layanan pelanggan, pencatatan transaksi dan stok, serta alur kerja operasional. Pengalaman tersebut membentuk ketertarikan saya pada sistem yang membantu pekerjaan menjadi lebih tertata.</p>
+        </div>
+        <aside class="about-sidebar">
+          <div class="info-card">
+            <p class="eyebrow" data-i18n="education">PENDIDIKAN</p>
+            <h3 data-i18n="educationDegree">D2 Informatika Komputer</h3>
+            <p data-i18n="educationDetails">Application Software Engineering · LP3I College Banda Aceh · Lulus 2026</p>
+          </div>
+          <div class="info-card strengths-card">
+            <p class="eyebrow" data-i18n="workingStyle">CARA SAYA BEKERJA</p>
+            <div class="strength-list">
+              <span data-i18n="strengthCurious">Cepat belajar</span>
+              <span data-i18n="strengthDetail">Teliti</span>
+              <span data-i18n="strengthCommunicate">Komunikatif</span>
+              <span data-i18n="strengthProblemSolve">Pemecahan masalah</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="interest-section">
+        <p class="eyebrow" data-i18n="interestsEyebrow">ARAH YANG SEDANG SAYA JELAJAHI</p>
+        <div class="interest-row">
+          <div><span class="interest-number">01</span><h3>Data Analyst</h3></div>
+          <p data-i18n="dataInterest">Mengolah dan memahami data untuk menemukan pola serta mendukung keputusan.</p>
+          <span class="interest-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="interest-row">
+          <div><span class="interest-number">02</span><h3>System Analyst</h3></div>
+          <p data-i18n="systemInterest">Memahami kebutuhan dan merancang gambaran sistem yang menjawab masalah.</p>
+          <span class="interest-arrow" aria-hidden="true">↗</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-inner"><span data-i18n="footerNote">Dibuat dengan rasa ingin tahu.</span><span>© <span class="current-year"></span> <span data-i18n="footerName">Hikmal Abrar</span></span></div></footer>
+  </body>
+</html>

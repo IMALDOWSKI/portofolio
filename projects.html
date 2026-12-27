@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Studi kasus OptikCore, sistem manajemen operasional toko optik.">
+    <title data-i18n="titleProjects">Proyek | Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" data-i18n-aria-label="homeLink"><span class="brand-mark">H.</span><span class="brand-name" data-i18n="brand">HIKMAL ABRAR</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria-label="openMenu"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" data-i18n-aria-label="mainNavigation">
+        <a class="nav-link" href="index.html" data-i18n="navHome">Beranda</a>
+        <a class="nav-link" href="about.html" data-i18n="navAbout">Tentang Saya</a>
+        <a class="nav-link is-active" href="projects.html" aria-current="page" data-i18n="navProjects">Proyek</a>
+        <a class="nav-link" href="cv.html" data-i18n="navCv">CV</a>
+        <a class="nav-link" href="contact.html" data-i18n="navContact">Kontak</a>
+        <button class="language-toggle" type="button" aria-label="Switch language to English">EN</button>
+      </nav>
+    </header>
+
+    <main class="page-shell interior-page">
+      <section class="page-heading">
+        <p class="eyebrow"><span class="section-number">02</span><span data-i18n="projectsEyebrow">PROYEK</span></p>
+        <h1 data-i18n="projectsTitle">Membangun sistem untuk<br><span class="accent-text">operasional optik.</span></h1>
+        <p class="page-lead" data-i18n="projectsLead">OptikCore berawal dari studi kasus mata kuliah System Design Analyst dan dikembangkan lebih lanjut dari kebutuhan operasional toko optik.</p>
+      </section>
+
+      <section class="project-stage">
+        <div class="stage-visual system-visual" role="img" data-i18n-aria-label="systemVisualLabel">
+          <div class="stage-grid"></div>
+          <div class="system-visual-top"><span>OPTIKCORE</span><span>OPERATIONS / 01</span></div>
+          <div class="system-center"><span data-i18n="systemCoreLabel">TOKO OPTIK</span><strong data-i18n="systemCoreTitle">Operasional terhubung</strong></div>
+          <div class="system-modules">
+            <span><small>01 /</small><b data-i18n="moduleSales">Transaksi</b></span>
+            <span><small>02 /</small><b data-i18n="moduleInventory">Inventaris</b></span>
+            <span><small>03 /</small><b data-i18n="moduleCustomer">Pelanggan</b></span>
+            <span><small>04 /</small><b data-i18n="moduleReports">Laporan</b></span>
+          </div>
+        </div>
+        <div class="stage-copy">
+          <p class="eyebrow" data-i18n="projectMeta">PROYEK PERSONAL · PENGEMBANGAN AKTIF</p>
+          <h2>OptikCore</h2>
+          <p data-i18n="projectIntro">Aplikasi web untuk membantu toko optik mengelola transaksi, stok, pelanggan, resep mata, booking, dan laporan dalam satu sistem.</p>
+          <div class="project-role">
+            <span class="skill-label" data-i18n="projectRoleLabel">PERAN SAYA</span>
+            <p data-i18n="projectRoleText">Saya mengerjakan seluruh siklus proyek: analisis kebutuhan, pengumpulan data, pengembangan, hingga deployment.</p>
+          </div>
+          <div class="project-tags"><span>Laravel 13</span><span>PHP 8.3</span><span>MySQL</span><span>Chart.js</span></div>
+          <div class="project-actions">
+            <a class="button button-primary" href="https://github.com/IMALDOWSKI/optik-nisa" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="repositoryLink">Lihat repository</span><span aria-hidden="true">↗</span>
+            </a>
+            <span class="project-status" data-i18n="projectStatus">Dikembangkan aktif</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-screenshots">
+        <div class="screenshots-heading">
+          <div>
+            <p class="eyebrow" data-i18n="screenshotsEyebrow">TAMPILAN APLIKASI</p>
+            <h2 data-i18n="screenshotsTitle">Sekilas antarmuka OptikCore.</h2>
+          </div>
+          <p data-i18n="screenshotsPrivacy">Data pelanggan, transaksi, dan angka operasional disamarkan untuk menjaga privasi.</p>
+        </div>
+        <div class="screenshot-grid">
+          <figure class="screenshot-card">
+            <img src="assets/projects/dashboard-redacted.png" alt="Tampilan dashboard OptikCore" data-i18n-alt="dashboardAlt" width="1783" height="768" loading="lazy">
+            <figcaption><strong data-i18n="dashboardCaption">Dashboard operasional</strong><span data-i18n="dashboardDescription">Ringkasan aktivitas dan visualisasi operasional.</span></figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="assets/projects/transactions.png" alt="Tampilan pengelolaan transaksi OptikCore" data-i18n-alt="transactionsAlt" width="1785" height="768" loading="lazy">
+            <figcaption><strong data-i18n="transactionsCaption">Pengelolaan transaksi</strong><span data-i18n="transactionsDescription">Daftar transaksi dengan status dan metode pembayaran.</span></figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="assets/projects/products.png" alt="Tampilan pengelolaan produk OptikCore" data-i18n-alt="productsAlt" width="1777" height="768" loading="lazy">
+            <figcaption><strong data-i18n="productsCaption">Data produk & inventaris</strong><span data-i18n="productsDescription">Pencarian, kategori, stok, dan status produk.</span></figcaption>
+          </figure>
+          <figure class="screenshot-card">
+            <img src="assets/projects/reports.png" alt="Tampilan laporan transaksi OptikCore" data-i18n-alt="reportsAlt" width="1777" height="768" loading="lazy">
+            <figcaption><strong data-i18n="reportsCaption">Laporan transaksi</strong><span data-i18n="reportsDescription">Penyaringan laporan dan opsi ekspor data.</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="project-story">
+        <div>
+          <p class="eyebrow" data-i18n="projectContextEyebrow">KONTEKS</p>
+          <h2 data-i18n="projectContextTitle">Berawal dari alur kerja yang masih manual.</h2>
+        </div>
+        <div class="story-copy">
+          <p data-i18n="projectContextText">Berdasarkan pengalaman langsung di toko optik, pencatatan transaksi, stok, dan resep pelanggan masih dilakukan secara manual. Studi kasus ini kemudian dikembangkan menjadi aplikasi web untuk menyatukan proses operasional tersebut.</p>
+          <div class="project-intent">
+            <span aria-hidden="true">↗</span>
+            <p data-i18n="projectIntent">Tujuannya: merapikan alur kerja, menjaga informasi operasional tetap terhubung, dan membantu pemilik memantau aktivitas toko.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-study-guide">
+        <p class="eyebrow" data-i18n="projectFeaturesEyebrow">FITUR UTAMA YANG DIIMPLEMENTASIKAN</p>
+        <div class="guide-grid">
+          <article><span>01</span><h3 data-i18n="featureSalesTitle">Transaksi & resep</h3><p data-i18n="featureSalesText">Transaksi multi-produk, diskon, pembayaran DP/cicilan, pencatatan resep mata, dan cetak struk.</p></article>
+          <article><span>02</span><h3 data-i18n="featureInventoryTitle">Inventaris & layanan</h3><p data-i18n="featureInventoryText">Stok, restok, supplier, garansi, booking, jadwal layanan, dan antrian digital.</p></article>
+          <article><span>03</span><h3 data-i18n="featureReportsTitle">Dashboard & laporan</h3><p data-i18n="featureReportsText">Ringkasan penjualan dan pengeluaran, analisis kategori, serta ekspor laporan ke PDF, CSV, dan Excel.</p></article>
+        </div>
+      </section>
+
+      <section class="project-relevance">
+        <div>
+          <p class="eyebrow" data-i18n="projectRelevanceEyebrow">RELEVANSI DENGAN ARAH KARIER</p>
+          <h2 data-i18n="projectRelevanceTitle">Analisis kebutuhan bertemu data operasional.</h2>
+        </div>
+        <p data-i18n="projectRelevanceText">Proyek ini menunjukkan proses memahami alur kerja, memecah kebutuhan menjadi modul sistem, dan menyajikan data transaksi sebagai ringkasan yang bisa dipantau. Fokus analitiknya adalah pelaporan operasional, bukan klaim pemodelan statistik.</p>
+      </section>
+
+      <section class="project-stack">
+        <p class="eyebrow" data-i18n="projectStackEyebrow">TEKNOLOGI</p>
+        <div class="stack-list"><span>Laravel 13</span><span>PHP 8.3</span><span>MySQL</span><span>Blade</span><span>Bootstrap</span><span>Chart.js</span><span>DomPDF</span><span>Railway</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-inner"><span data-i18n="footerNote">Dibuat dengan rasa ingin tahu.</span><span>© <span class="current-year"></span> <span data-i18n="footerName">Hikmal Abrar</span></span></div></footer>
+  </body>
+</html>

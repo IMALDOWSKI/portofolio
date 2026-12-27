@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ringkasan pendidikan, kemampuan, dan pengalaman.">
+    <title data-i18n="titleCv">CV | Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" data-i18n-aria-label="homeLink"><span class="brand-mark">H.</span><span class="brand-name" data-i18n="brand">HIKMAL ABRAR</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria-label="openMenu"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" data-i18n-aria-label="mainNavigation">
+        <a class="nav-link" href="index.html" data-i18n="navHome">Beranda</a>
+        <a class="nav-link" href="about.html" data-i18n="navAbout">Tentang Saya</a>
+        <a class="nav-link" href="projects.html" data-i18n="navProjects">Proyek</a>
+        <a class="nav-link is-active" href="cv.html" aria-current="page" data-i18n="navCv">CV</a>
+        <a class="nav-link" href="contact.html" data-i18n="navContact">Kontak</a>
+        <button class="language-toggle" type="button" aria-label="Switch language to English">EN</button>
+      </nav>
+    </header>
+
+    <main class="page-shell interior-page">
+      <section class="cv-print-header" data-i18n-aria-label="cvPrintHeaderLabel">
+        <h1>Hikmal Abrar</h1>
+        <p data-i18n="cvPrintRole">Lulusan IT · Minat pada analisis data dan sistem</p>
+        <div class="cv-print-contact">
+          <a href="mailto:hikmal393@gmail.com">hikmal393@gmail.com</a>
+          <a href="https://github.com/IMALDOWSKI">github.com/IMALDOWSKI</a>
+          <a href="https://wa.me/6282179736557">0821 7973 6557</a>
+        </div>
+      </section>
+      <section class="page-heading">
+        <p class="eyebrow"><span class="section-number">03</span><span data-i18n="cvEyebrow">RINGKASAN PROFESIONAL</span></p>
+        <h1 data-i18n="cvTitle">Perjalanan belajar<br><span class="accent-text">dan kemampuan.</span></h1>
+        <p class="page-lead" data-i18n="cvLead">Ringkasan ini mencakup pendidikan, minat, dan kemampuan yang relevan dengan arah karier saya di analisis data dan sistem.</p>
+        <div class="cv-actions">
+          <button class="button button-primary" id="print-cv" type="button"><span data-i18n="printCv">Cetak / Simpan sebagai PDF</span><span aria-hidden="true">↗</span></button>
+          <span class="print-hint" data-i18n="printCvHint">Pilih “Save as PDF” pada dialog cetak browser.</span>
+        </div>
+      </section>
+
+      <section class="cv-layout">
+        <div class="cv-main">
+          <div class="cv-section">
+            <p class="eyebrow" data-i18n="cvEducation">PENDIDIKAN</p>
+            <article class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div><h2 data-i18n="studyDegree">D2 Informatika Komputer — Application Software Engineering</h2><p data-i18n="studyDetails">LP3I College Banda Aceh · Lulus 2026</p></div>
+              <span class="timeline-label" data-i18n="graduated">LULUS 2026</span>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div><h2 data-i18n="secondaryDegree">SMA Negeri 1 Dewantara</h2><p data-i18n="secondaryDetails">Jurusan IPA</p></div>
+              <span class="timeline-label">2018–2021</span>
+            </article>
+          </div>
+          <div class="cv-section">
+            <p class="eyebrow" data-i18n="cvExperience">PENGALAMAN KERJA</p>
+            <div class="experience-list">
+              <article class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div><h2>SimpangLima Grocery</h2><p data-i18n="productionRole">Staf Produksi</p></div>
+                <span class="timeline-label">2024–2026</span>
+                <ul class="experience-points">
+                  <li data-i18n="groceryTaskOne">Mengolah dan mengemas produk seperti sayuran, roti, daging, dan makanan siap saji.</li>
+                  <li data-i18n="groceryTaskTwo">Menyiapkan produk makanan dan minuman, termasuk marinasi, sandwich, dan jus.</li>
+                  <li data-i18n="groceryTaskThree">Membantu pencatatan stok dan pendataan barang secara manual.</li>
+                  <li data-i18n="groceryTaskFour">Menjaga kualitas pekerjaan dan menyelesaikan tugas sesuai target operasional.</li>
+                </ul>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div><h2>Optik Nisa</h2><p data-i18n="optikRole">Staf Administrasi & Perakitan Kacamata</p></div>
+                <span class="timeline-label">2022–2024</span>
+                <ul class="experience-points">
+                  <li data-i18n="optikTaskOne">Melayani pelanggan, mencatat keluhan mata, dan membantu proses pemeriksaan serta pemilihan frame dan lensa.</li>
+                  <li data-i18n="optikTaskTwo">Menangani pembayaran, pencatatan pemasukan dan pengeluaran, serta rekap transaksi harian.</li>
+                  <li data-i18n="optikTaskThree">Mencatat data pelanggan, resep kacamata, persediaan, dan kebutuhan pemesanan barang.</li>
+                  <li data-i18n="optikTaskFour">Merakit kacamata sesuai resep dan pesanan pelanggan.</li>
+                  <li data-i18n="optikTaskFive">Memastikan kesesuaian catatan transaksi, stok, dan data operasional toko.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+          <div class="cv-section">
+            <p class="eyebrow" data-i18n="cvTraining">PELATIHAN</p>
+            <article class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div><h2 data-i18n="pythonTraining">Pelatihan Pemrograman Python Tingkat Dasar</h2><p data-i18n="pythonTrainingProvider">Lab Komputer Indonesia</p></div>
+              <span class="timeline-label">2023</span>
+            </article>
+          </div>
+          <div class="cv-section">
+            <p class="eyebrow" data-i18n="cvCommunity">KETERLIBATAN KOMUNITAS</p>
+            <article class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div><h2>Pemuda BTN Glee Madat Ceudah</h2><p data-i18n="communityParticipation">Kegiatan organisasi pemuda</p></div>
+              <span class="timeline-label">2019–<span data-i18n="present">sekarang</span></span>
+            </article>
+          </div>
+          <div class="cv-section">
+            <p class="eyebrow" data-i18n="cvProjects">PROYEK TERKAIT</p>
+            <article class="cv-project">
+              <div class="cv-project-heading">
+                <div><h2>OptikCore</h2><p data-i18n="projectCvRole">Penggagas Proyek · System Analyst · Implementasi berbantuan AI</p></div>
+                <a href="https://github.com/IMALDOWSKI/optik-nisa" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="projectRepositoryLabel"><span data-i18n="projectRepository">Repository</span><span aria-hidden="true"> ↗</span></a>
+              </div>
+              <ul class="experience-points">
+                <li data-i18n="projectCvOwnership">Menginisiasi proyek; menganalisis kebutuhan, mengumpulkan data, merancang sistem, dan mengembangkan aplikasi dengan bantuan AI hingga deployment.</li>
+                <li data-i18n="projectCvArtifacts">Menyusun flowchart, use case, activity diagram, dan ERD sebagai dokumentasi rancangan sistem.</li>
+                <li data-i18n="projectCvFeatures">Mencakup transaksi, data pelanggan dan resep, inventaris, booking, dashboard, serta laporan operasional.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+        <aside class="cv-sidebar">
+          <div class="info-card">
+            <p class="eyebrow" data-i18n="cvFocus">FOKUS SAAT INI</p>
+            <div class="skill-group"><span class="skill-label" data-i18n="skillInterest">MINAT</span><div class="skill-chips"><span>Data Analysis</span><span>System Analysis</span></div></div>
+            <div class="skill-group"><span class="skill-label" data-i18n="skillFoundation">FONDASI PEMBELAJARAN</span><div class="skill-chips"><span data-i18n="fullStack">Pengembangan full-stack</span></div></div>
+            <div class="skill-group"><span class="skill-label" data-i18n="technicalBasics">KEMAMPUAN TEKNIS DASAR</span><div class="skill-chips"><span>Windows</span><span data-i18n="troubleshooting">Troubleshooting perangkat keras & lunak</span><span data-i18n="networking">Jaringan dasar</span><span data-i18n="databaseBasics">Dasar database</span><span data-i18n="webBasics">Dasar pengembangan web</span></div></div>
+            <div class="skill-group"><span class="skill-label" data-i18n="toolsUsed">TEKNOLOGI DIGUNAKAN DI OPTIKCORE</span><div class="skill-chips"><span>Laravel 13</span><span>PHP 8.3</span><span>MySQL</span><span>Blade</span><span>Bootstrap</span><span>Chart.js</span><span>DomPDF</span><span>Railway</span></div></div>
+            <div class="skill-group"><span class="skill-label" data-i18n="softSkills">KETERAMPILAN PERSONAL</span><div class="skill-chips"><span data-i18n="analyticalThinking">Berpikir analitis</span><span data-i18n="problemSolving">Pemecahan masalah</span><span data-i18n="detailOriented">Teliti</span><span data-i18n="adaptable">Adaptif</span><span data-i18n="eagerToLearn">Mau terus belajar</span></div></div>
+            <div class="skill-group"><span class="skill-label" data-i18n="languages">BAHASA</span><div class="skill-chips"><span data-i18n="indonesianLevel">Bahasa Indonesia · Native</span><span data-i18n="englishLevel">Bahasa Inggris · Dasar</span><span data-i18n="japaneseLevel">Bahasa Jepang · Dasar</span></div></div>
+            <p class="small-note" data-i18n="skillsNote">Teknologi ini ditampilkan berdasarkan stack proyek, bukan sebagai penilaian tingkat kemahiran.</p>
+          </div>
+          <a class="button button-outline button-full" href="contact.html"><span data-i18n="contactForCv">Hubungi saya</span><span aria-hidden="true">↗</span></a>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-inner"><span data-i18n="footerNote">Dibuat dengan rasa ingin tahu.</span><span>© <span class="current-year"></span> <span data-i18n="footerName">Hikmal Abrar</span></span></div></footer>
+  </body>
+</html>
