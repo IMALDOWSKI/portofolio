@@ -294,6 +294,34 @@ h1, h2, h3, p { margin-top: 0; }
 .section-number { color: var(--forest); }
 .page-heading h1 { max-width: 850px; margin-bottom: 20px; font-size: clamp(42px, 5.4vw, 63px); }
 .page-lead { max-width: 650px; margin-bottom: 0; }
+.about-page-heading { display: grid; grid-template-columns: minmax(0, 1fr) 290px; align-items: center; gap: 64px; }
+.about-page-heading-copy { min-width: 0; }
+.about-page-heading h1 { max-width: 700px; font-size: clamp(42px, 4.2vw, 54px); }
+.about-photo-preview { width: 100%; max-width: 290px; margin: 0; }
+.portrait-placeholder {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid var(--art-border);
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at 50% 24%, rgba(255,255,255,.82), transparent 48%),
+    linear-gradient(155deg, var(--portrait-light) 0%, var(--portrait-dark) 100%);
+  box-shadow: 0 16px 38px rgba(25,36,31,.08);
+}
+.portrait-placeholder::before, .portrait-placeholder::after { position: absolute; z-index: 0; border: 1px solid var(--art-orbit); border-radius: 50%; content: ""; pointer-events: none; }
+.portrait-placeholder::before { top: -34%; right: -25%; width: 105%; aspect-ratio: 1; }
+.portrait-placeholder::after { right: -7%; bottom: -34%; left: -7%; height: 56%; border-color: var(--art-orbit-strong); }
+.about-portrait { position: absolute; z-index: 1; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
+.about-photo-preview figcaption { margin-top: 10px; color: var(--muted); font-family: var(--mono); font-size: 9px; letter-spacing: .04em; line-height: 1.6; }
+.portrait-placeholder {
+  --portrait-light: #edf2eb;
+  --portrait-dark: #dce5dc;
+}
+:root[data-theme="dark"] .portrait-placeholder {
+  --portrait-light: #e4e9e4;
+  --portrait-dark: #cbd4cd;
+}
 .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 100px; padding-bottom: 80px; border-bottom: 1px solid var(--line); }
 .about-narrative .eyebrow { margin-bottom: 17px; }
 .about-narrative h2, .stage-copy h2, .contact-card h2 {
@@ -426,6 +454,8 @@ h1, h2, h3, p { margin-top: 0; }
   .site-header { width: min(100% - 44px, 1100px); }
   .page-shell, .section-shell, .footer-inner { width: min(100% - 44px, 1100px); }
   .site-nav { gap: 19px; }
+  .about-page-heading { grid-template-columns: minmax(0, 1fr) 240px; gap: 32px; }
+  .about-page-heading h1 { font-size: clamp(38px, 4.8vw, 48px); }
   .hero { min-height: auto; grid-template-columns: 1fr .9fr; gap: 28px; padding-top: 65px; padding-bottom: 65px; }
   .hero h1 { font-size: clamp(42px, 6vw, 58px); }
   .hero-art { min-height: 370px; padding: 23px 20px; }
@@ -457,6 +487,8 @@ h1, h2, h3, p { margin-top: 0; }
   .page-heading { margin-bottom: 45px; }
   .page-heading h1 { font-size: clamp(39px, 10vw, 53px); }
   .page-lead { font-size: 14px; }
+  .about-page-heading { grid-template-columns: 1fr; gap: 27px; }
+  .about-photo-preview { max-width: 270px; }
   .about-grid, .project-stage, .cv-layout { grid-template-columns: 1fr; gap: 36px; }
   .about-grid { padding-bottom: 55px; }
   .about-narrative h2, .stage-copy h2 { font-size: 26px; }
